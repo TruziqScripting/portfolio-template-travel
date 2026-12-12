@@ -182,7 +182,7 @@ if (cfg.places) {
   navItems.push(["places", nav.places]);
   sections.push(section("places",
     head(pl, true) + "      <div class=\"places-grid\" style=\"--cols:" + cols + "\">\n" +
-    items.map((it, i) => "        <article class=\"place pv" + (i % 5) + "\"><div class=\"place-art\">" +
+    items.map((it, i) => "        <article class=\"place pv" + (i % 5) + "\"><div class=\"place-art" + (it.image ? " has-img" : "") + "\">" +
       (it.image ? "<img src=\"" + esc(it.image) + "\" alt=\"" + esc(it.alt || it.name) + "\" width=\"600\" height=\"750\" loading=\"lazy\" decoding=\"async\">" : "") +
       "</div><div class=\"place-body\">" + (it.year ? "<span class=\"place-year\">" + esc(it.year) + "</span>" : "") +
       "<h3>" + esc(it.name) + "</h3>" + (it.note ? "<p>" + esc(it.note) + "</p>" : "") + "</div></article>").join("\n") + "\n      </div>\n"));
