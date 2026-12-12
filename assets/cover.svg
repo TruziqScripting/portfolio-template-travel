@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" width="1600" height="700" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a sunset over mountains and the sea">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D5A8"/><stop offset=".55" stop-color="#F2A27A"/><stop offset="1" stop-color="#E7745A"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF1CF" stop-opacity=".95"/><stop offset=".45" stop-color="#FFD9A0" stop-opacity=".35"/><stop offset="1" stop-color="#FFD9A0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A7F86"/><stop offset="1" stop-color="#0B3A44"/></linearGradient>
+  </defs>
+  <rect width="1600" height="700" fill="url(#sky)"/>
+  <circle cx="1090" cy="330" r="330" fill="url(#glow)"/>
+  <circle cx="1090" cy="330" r="92" fill="#FFF1CF"/>
+  <path d="M0 380 L120 300 L210 350 L330 250 L470 360 L560 320 L690 400 L690 520 L0 520Z" fill="#E8A58C" opacity=".75"/>
+  <path d="M780 420 L920 340 L1010 395 L1140 300 L1290 400 L1400 345 L1600 440 L1600 520 L780 520Z" fill="#D98C7E" opacity=".7"/>
+  <path d="M0 430 L150 340 L260 410 L400 290 L560 420 L700 360 L860 450 L860 540 L0 540Z" fill="#5C9A9A"/>
+  <path d="M1000 470 L1180 380 L1300 450 L1440 360 L1600 470 L1600 540 L1000 540Z" fill="#3F8085"/>
+  <rect y="500" width="1600" height="200" fill="url(#sea)"/>
+  <g stroke="#FFE3B0" stroke-linecap="round" opacity=".7">
+    <path d="M1010 530h160" stroke-width="5"/><path d="M1040 556h100" stroke-width="5"/><path d="M1000 584h180" stroke-width="4"/><path d="M1060 612h60" stroke-width="4"/><path d="M1030 640h120" stroke-width="3"/>
+  </g>
+  <path d="M0 640 C 300 600 500 690 800 650 S 1300 610 1600 660 L1600 700 L0 700Z" fill="#0A2F38" opacity=".55"/>
+  <g transform="translate(330 560)"><path d="M0 0h110l-18 26H18z" fill="#FFFBF4"/><path d="M52 -6V-92l50 80z" fill="#FFFBF4"/><path d="M46 -6V-70l-38 64z" fill="#F5EDE0"/></g>
+  <g fill="none" stroke="#7A3B2E" stroke-width="3" stroke-linecap="round"><path d="M700 170q14-16 28 0q14-16 28 0"/><path d="M780 130q10-12 20 0q10-12 20 0"/><path d="M640 120q8-10 16 0q8-10 16 0"/></g>
+</svg>

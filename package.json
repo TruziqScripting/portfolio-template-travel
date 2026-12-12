@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-template-travel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A fast, config-driven travel & lifestyle personal site. Warm sand and ocean palette, polaroid hero. Design by Omar Elhoushi.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node optimize-images.js && npm run minify && node build.js",
+    "build:html": "node build.js",
+    "minify": "csso styles.css -o styles.min.css && terser script.js -c -m -o script.min.js",
+    "images": "node optimize-images.js",
+    "serve": "npx --yes serve ."
+  },
+  "devDependencies": {
+    "csso-cli": "^4.0.2",
+    "sharp": "^0.34.0",
+    "terser": "^5.31.0"
+  }
+}
