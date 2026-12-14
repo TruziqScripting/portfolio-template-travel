@@ -273,7 +273,7 @@ if (cfg.contact && socials.length) {
 const seo = cfg.seo || {};
 const title = creator ? creator + " — " + brand : (seo.title || brand);
 const description = seo.description || "";
-// Link preview: the wide cover cropped to 1200×630 (og.jpg) when it exists, else the square mark.
+// Link preview: the wide cover cropped to 1200×630 (og.jpg) when it exists, else the square logo emblem.
 const ogWide = exists("assets/img/og.jpg");
 const ogImgFile = ogWide ? "assets/img/og.jpg" : exists("assets/img/avatar-og.jpg") ? "assets/img/avatar-og.jpg" : cfg.photo;
 const ogImgUrl = url ? url + ogImgFile + "?v=" + fileVer(ogImgFile) : "";

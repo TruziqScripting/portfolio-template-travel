@@ -22,9 +22,9 @@ module.exports = {
   // Highlight colour for buttons, labels and links (terracotta).
   accent: "#C56B4A",
 
-  // Square brand mark: the polaroid in the hero, the top bar, the footer and the favicon.
-  // PLACEHOLDER until there is a personal photo.
-  photo: "assets/mark.svg",
+  // Square logo emblem (the circle from assets/logo/beyond-the-wild-logo.jpg, without the wordmark):
+  // the polaroid in the hero, the top bar, the footer, the favicon and the app icons.
+  photo: "assets/logo/emblem.png",
   photoAlt: "Beyond The Wild",
 
   seo: {
