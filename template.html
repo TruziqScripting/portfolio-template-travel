@@ -7,49 +7,60 @@
 <meta name="description" content="{{description}}">
 <meta name="author" content="{{name}}">
 {{{canonical}}}<meta name="robots" content="index, follow">
-<meta name="theme-color" content="{{themeColor}}">
-<meta name="color-scheme" content="light">
 <script type="application/ld+json">{{{jsonld}}}</script>
+<meta name="theme-color" content="#F5EDE0">
+<meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{title}}">
 <meta property="og:description" content="{{description}}">
-<meta property="og:site_name" content="{{name}}">
+<meta property="og:site_name" content="{{brand}}">
 <meta property="og:locale" content="en_US">
 {{{ogUrl}}}{{{ogImage}}}<meta name="twitter:title" content="{{title}}">
 <meta name="twitter:description" content="{{description}}">
 {{{icons}}}<link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/dm-serif-display-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.min.css?v={{cssVer}}">
-<style>:root{--accent:{{accent}};--on-accent:{{onAccent}};--accent-ink:{{accentInk}};--accent-deep:{{accentDeep}}}</style>
+<style>:root{--accent:{{accent}};--on-accent:{{onAccent}};--accent-ink:{{accentInk}}}</style>
 <script>document.documentElement.classList.add('js')</script>
 <script src="script.min.js?v={{jsVer}}" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 
-<header class="nav">
-  <a class="wordmark" href="#{{homeId}}">{{wordmark}}</a>
-  <nav class="nav-links" aria-label="Primary">
-    {{{nav}}}
-  </nav>
-  <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="menu">Menu</button>
-</header>
-
-<dialog class="menu" id="menu" aria-label="Menu">
-  <div class="menu-top">
-    <span class="wordmark">{{wordmark}}</span>
-    <button class="menu-close" type="button" data-menu-close>Close</button>
+<header class="topbar">
+  <div class="nav-row">
+    <a class="brand" href="#top" aria-label="{{brand}}, back to top">
+      {{{topAvatar}}}
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      {{{nav}}}
+    </nav>
+    <div class="top-actions">
+      {{{topCta}}}
+    </div>
   </div>
-  <nav class="menu-list" aria-label="Mobile">
-    {{{menuNav}}}
-  </nav>
-  <p class="menu-note">{{menuNote}}</p>
-</dialog>
+</header>
 
 <main id="content">
 {{{main}}}
 </main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-logo"><a href="#top" aria-label="Back to top">{{{footAvatar}}}<span class="footer-name">{{brand}}</span></a></p>
+      {{{footerSlogan}}}
+    </div>
+    <div>
+      <p class="footer-label">Sections</p>
+      <ul class="footer-links">
+        {{{footNav}}}
+      </ul>
+    </div>
+    {{{footSocials}}}
+  </div>
+  <div class="wrap footer-base"><p>© <span id="year">{{year}}</span> {{brand}}{{{footerCreator}}}</p></div>
+</footer>
 </body>
 </html>
