@@ -1,0 +1,22 @@
+{
+  "name": "Beyond The Wild",
+  "short_name": "Beyond The Wild",
+  "description": "Explore beyond the ordinary. Travel, animals, and a new chapter in Portugal.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f2ea",
+  "theme_color": "#f6f2ea",
+  "icons": [
+    {
+      "src": "assets/mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

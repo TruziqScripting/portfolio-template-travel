@@ -1,8 +1,8 @@
 {
-  "name": "portfolio-template-travel",
+  "name": "beyond-the-wild",
   "version": "1.0.0",
   "private": true,
-  "description": "A fast, config-driven travel & lifestyle personal site. Warm sand and ocean palette, polaroid hero. Design by Omar Elhoushi.",
+  "description": "Beyond The Wild — a config-driven portfolio for travel, animals, growth and life abroad. Built on the travel portfolio template.",
   "license": "MIT",
   "scripts": {
     "build": "node optimize-images.js && npm run minify && node build.js",

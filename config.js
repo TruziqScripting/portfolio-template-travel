@@ -1,149 +1,297 @@
 // ─────────────────────────────────────────────────────────────────────────────
-//  config.js — the ONLY file you need to edit to make this site yours.
-//  (Travel & lifestyle edition of the portfolio template.)
+//  config.js — edit this file to change the words, photos and section order.
 //
-//  • Edit the text between the quotes. Keep the commas and brackets in place.
-//  • Plain text only (no HTML). "&" and quotes are escaped for you.
-//  • Add or remove items in any list: focus cards, values, socials, …
-//  • Leave a section out (delete it, or set it to null) and it disappears from the page.
-//  • After saving, the page is rebuilt automatically on GitHub (≈30 s), or run
-//    "node build.js" on your computer. See README.md.
+//  Beyond The Wild. The page is rebuilt from this file (node build.js).
+//  Plain text only. "&" and quotes are escaped for you.
+//
+//  REORDER: move a line in `sections`. The menu follows that list.
+//  HIDE: delete a line, or set that section's object to null.
+//  A brand-new section type also needs a renderer in build.js.
+//
+//  Search this file for PLACEHOLDER before launch:
+//    • creatorName  (still unconfirmed — leave it empty, do not invent one)
+//    • every image path under assets/placeholders/ and every film URL
+//  The only social link is Instagram. Collaborations are a DM to that account.
 // ─────────────────────────────────────────────────────────────────────────────
 module.exports = {
-  // Language code for the <html lang=""> attribute, e.g. "en", "nl", "de".
   lang: "en",
 
-  // Your name. Used in the page title, logo alt text, footer and search-engine data.
-  name: "Your Name",
+  // Brand. This is what the site shows until a personal name is confirmed.
+  name: "Beyond The Wild",
+  wordmark: "Beyond the Wild",
 
-  // Highlight colour for buttons, labels and links. The page is light (sand/cream), so pick a
-  // colour that is rich enough to read: deep coral, terracotta, teal, plum, forest …
-  // Text on buttons switches between white and dark automatically, and a darker shade
-  // of your colour is used for small text so it stays readable (WCAG AA).
-  // Examples: "#B5451F" terracotta (default) · "#0F7B6C" lagoon · "#9B3D6B" plum · "#2F6B3F" jungle
-  accent: "#B5451F",
+  // PLACEHOLDER — creator name is not confirmed.
+  // Leave this as an empty string. Do not put a name here until it is confirmed.
+  // When it is set, the build uses it in the page title, the footer and the
+  // structured data. While it is empty, none of those show a personal name.
+  creatorName: "",
 
-  // Your profile photo: square, at least 600×600 px works best. JPG, PNG, WebP or SVG.
-  // It appears as the polaroid in the hero, in the top bar and as the favicon.
-  // Drop the file in the assets/ folder and put its path here.
-  // (The default is a generic placeholder avatar. Replace it!)
-  photo: "assets/photo.svg",
+  // Terracotta accent on the light page. Buttons and small labels use it.
+  // background / ink are the page colours the contrast check measures against.
+  accent: "#C56B4A",
+  background: "#F6F2EA",
+  ink: "#2A2622",
 
-  // Search engines and link previews (WhatsApp, LinkedIn, iMessage, X …).
+  // Square mark. Used for the favicon only (the header is the wordmark).
+  photo: "assets/mark.svg",
+  photoAlt: "Beyond The Wild",
+
   seo: {
-    title: "Your Name — Traveller & storyteller",
-    description: "Your Name is a traveller and storyteller. Stories, places and routes from around the world, in one or two sentences (max ~155 characters).",
-    // Full address of your live site, e.g. "https://yourname.github.io/portfolio/".
-    // Leave empty on GitHub Pages: it is detected from your repository automatically.
-    // Set it yourself if you use a custom domain (e.g. "https://yourname.com/").
+    title: "Beyond The Wild — Travel, animals & life abroad",
+    description: "The person behind Beyond the Wild. Travel, animals, growth and a new chapter in Portugal — stories, lessons and moments from the journey.",
+    // Full address of the live site, e.g. "https://beyondthewild.journey/".
+    // Leave empty on GitHub Pages: it is detected from the repository.
+    // PLACEHOLDER domain — set this when the custom domain is confirmed.
     url: "",
+    imageAlt: "Snow-covered peaks and a dark forest under the Milky Way, with a meteor in the sky",
   },
 
-  // Top of the page.
-  hero: {
-    badge: "Traveller & storyteller",
-    headline: ["Collecting places.", "Telling stories."], // shown big, line 2 in italic
-    intro: "A short introduction in one or two sentences: who you are, where you have been and what keeps you moving.",
-    // Wide cover picture under the headline (landscape, at least 1600×700 px; JPG, PNG, WebP or SVG).
-    // Set to null to hide it. The default is a generated sunset illustration. Replace it!
-    cover: "assets/cover.svg",
-    coverAlt: "Illustration of a sunset over mountains and the sea",
-    secondaryLabel: "About me", // text of the second (outlined) button
-    caption: "Your Name, somewhere new", // handwritten-style line under your polaroid
-    // The "itinerary" card on the cover (3–5 items look best).
-    listTitle: "Itinerary",
-    list: [
-      { title: "Slow travel", note: "Long stays" },
-      { title: "Food & markets", note: "Local flavours" },
-      { title: "Photography", note: "Light & people" },
-      { title: "Writing", note: "Stories & guides" },
-    ],
-  },
+  // Shared by the footer and the last line of About. Keep this wording.
+  closing: "Beyond the Wild — Discover more. Experience more. Live beyond the familiar.",
 
-  about: {
-    eyebrow: "About me",
-    heading: ["Your Name.", "Curious. Restless. Grateful."],
-    // The first paragraph is shown larger as a lead. Add as many as you like.
-    paragraphs: [
-      "This is the lead paragraph. Introduce yourself in a sentence or two: where you are from, where you are now. It is shown in larger type.",
-      "Add a second paragraph about how you travel, the trips that changed you and what you want to share. Replace all of this text with your own story.",
-      "A third paragraph can cover how people can work with you, follow your journeys or ask for travel tips.",
-    ],
-    // Set quote to null to hide it.
-    quote: { label: "My travel motto:", text: "Write one memorable sentence here." },
-  },
-
-  // OPTIONAL: places you have been (or want to go). Set places to null to hide the section.
-  // Each place: name, note (e.g. the country), year (optional), image (optional photo path;
-  // without one a colourful postcard-style card is shown).
-  places: {
-    eyebrow: "Destinations",
-    heading: ["Places I have been.", "And where next."],
-    intro: "A few stops from the map, with more to come.",
-    items: [
-      { name: "Lisbon", note: "Portugal", year: "2023" },
-      { name: "Kyoto", note: "Japan", year: "2024" },
-      { name: "Oaxaca", note: "Mexico", year: "2024" },
-      { name: "Cape Town", note: "South Africa", year: "2025" },
-      { name: "Reykjavík", note: "Iceland", year: "Next" },
-    ],
-  },
-
-  focus: {
-    eyebrow: "What I do",
-    heading: ["Ways I explore.", "What I care about."],
-    intro: "One sentence that introduces the cards below.",
-    // Any number of cards (4–6 look best).
-    cards: [
-      { title: "Slow travel", text: "Staying long enough to learn a place, one sentence." },
-      { title: "Food & markets", text: "Eating my way through a city, one sentence." },
-      { title: "Photography", text: "Chasing light and people on the road, one sentence." },
-      { title: "Writing", text: "Turning trips into stories and guides, one sentence." },
-    ],
-    // Small pill under the cards. Set hobby to null to hide it.
-    // Shown as a postage stamp. icon: "star" | "bike" | "camera" | "music" | "book" | "plane" | "compass"
-    hobby: { label: "Off the clock", prefix: "Hobby", text: "Your hobby", icon: "compass" },
-  },
-
-  // Set values to null to hide the section.
-  values: {
-    eyebrow: "Values",
-    heading: ["What I value.", "Four principles."],
-    items: [
-      { title: "Curiosity", text: "Ask questions, take the side street, say yes to the unknown." },
-      { title: "Respect", text: "Travel lightly and leave places better than you found them." },
-      { title: "Connection", text: "The best souvenirs are the people you meet along the way." },
-      { title: "Slowness", text: "Stay a little longer. The good stuff happens after day three." },
-    ],
-  },
-
-  // Big statement lines. Set philosophy to null to hide the section.
-  philosophy: {
-    eyebrow: "Motto",
-    lines: ["Go far.", "Stay curious.", "Travel light.", "Come home changed."],
-  },
-
-  contact: {
-    eyebrow: "Contact",
-    heading: ["Follow along.", "Let's connect."],
-    text: "One sentence that tells visitors where to find you, for collaborations, tips or just a hello.",
-  },
-
-  // Your links. The FIRST one is the main call-to-action (top bar + hero button).
-  // network: "instagram" | "linkedin" | "x" | "github" | "youtube" | "tiktok" | "email" | "website"
-  // label:   the text shown on the card, e.g. "@yourhandle" or "you@example.com"
-  // url:     the full link. For email you can write just the address.
-  // verb:    optional button text, e.g. "Follow", "Connect", "Say hi" (sensible default per network)
-  socials: [
-    { network: "instagram", label: "@yourhandle", url: "https://www.instagram.com/yourhandle/" },
-    { network: "linkedin", label: "Your Name", url: "https://www.linkedin.com/in/your-name/" },
-    { network: "email", label: "you@example.com", url: "you@example.com" },
+  // Page order is this list's order. `id` is the URL hash. `nav` is the menu
+  // label — omit it to keep a section on the page but out of the menu.
+  // The Portugal chapter lives in About and in the journal notes, not as its own section.
+  sections: [
+    { id: "top", key: "hero" },
+    { id: "about", key: "about", nav: "About" },
+    { id: "journal", key: "journal", nav: "Journal" },
+    { id: "follow", key: "social", nav: "Follow" },
+    { id: "colophon", key: "footer" },
   ],
 
-  footer: {
-    slogan: "Your slogan or a line from the road.",
+  // Site-wide pillars. About renders these as cards. The journal filters use
+  // the same four, in this order. Adventure notes live under Travel.
+  pillars: [
+    {
+      id: "travel",
+      emoji: "🌍",
+      label: "Travel & Exploration",
+      text: "Discovering new destinations, cultures, places and experiences.",
+    },
+    {
+      id: "nature",
+      emoji: "🐾",
+      label: "Animals & Nature",
+      text: "My appreciation for animals, wildlife, animal care and the natural world.",
+    },
+    {
+      id: "growth",
+      emoji: "💻",
+      label: "Personal & Professional Growth",
+      text: "Developing new skills, exploring opportunities and building a future that reflects my ambitions.",
+    },
+    {
+      id: "lifestyle",
+      emoji: "🌱",
+      label: "Lifestyle & Experiences",
+      text: "Everyday moments, new connections, challenges and the little things that make life meaningful.",
+    },
+  ],
+
+  hero: {
+    // Styled as BEYOND / the / WILD. CSS uppercases the large lines.
+    titleLead: "Beyond",
+    titleMid: "the",
+    titleEnd: "Wild",
+    tagline: "Explore beyond the ordinary. Capture what matters. Experience more.",
+    cta: "Read the journal",
+    // PLACEHOLDER — full-bleed still. Swap the path for a photograph of your own.
+    // JPG, PNG or WebP. The build makes AVIF, WebP and a share image from it.
+    image: "assets/placeholders/hero.jpg",
+    imageAlt: "Snow-covered peaks and a dark forest under the Milky Way, with a meteor in the sky",
+    // PLACEHOLDER film. Phones keep the still. Wide screens may play this muted loop.
+    video: "https://videos.pexels.com/video-files/857195/857195-hd_1280_720_25fps.mp4",
   },
 
-  // Section names in the top menu (optional).
-  nav: { about: "About", places: "Places", focus: "Focus", values: "Values", philosophy: "Motto", contact: "Contact" },
+  // About — keep this wording. Headings, the four cards and the closing lines
+  // are styled by the build. The four cards are the pillars above.
+  about: {
+    heading: "The person behind the journey.",
+    before: [
+      "Hey, welcome! I’m the person behind Beyond the Wild.",
+      "I’m someone with a passion for exploring, discovering new things and making the most out of life. I believe the world has so much more to offer than what we see in our everyday surroundings, and I’m always curious about what lies beyond the familiar.",
+      "My journey has brought me to new places, different cultures and unexpected experiences. Currently, I’m starting a new chapter in Portugal, where I’m building a new life, discovering new opportunities and embracing everything that comes with stepping outside my comfort zone.",
+    ],
+    cardsLabel: "A few things that define my journey:",
+    after: [
+      "Beyond the Wild is more than just a travel page. It’s a personal collection of experiences, stories, lessons and moments that make up my journey.",
+      "I want to share the beautiful moments, but also the reality behind them. The unexpected challenges, the things I learn, the people I meet and the experiences that shape who I become along the way.",
+      "I don’t have everything figured out, and that’s exactly what makes this journey exciting.",
+      "There’s always something new to discover, something to learn and another adventure waiting around the corner.",
+      "This is my journey, and I’m glad you’re part of it.",
+    ],
+    signoff: "🌿 Let’s explore beyond the familiar.",
+  },
+
+  journal: {
+    heading: "From the journal.",
+    // The old Life in Portugal section lives here: the move, then the notes.
+    intro: "I moved to Lisbon at the end of October 2026. Notes from the road and from that chapter.",
+    moreLabel: "More stories",
+    preview: 6,
+    // Copy a post to add one. status: "upcoming" or "placeholder" when it is not a finished piece.
+    // image is the card thumbnail and the picture at the top of the story popup.
+    // body is optional: an array of paragraphs shown in the popup. Leave it as []
+    // until the story is written. Do not invent paragraphs. An empty body shows the
+    // excerpt plus a short note that the full story is coming, with the Instagram link.
+    // Example:
+    //   body: [
+    //     "First paragraph of the story.",
+    //     "Second paragraph.",
+    //   ],
+    soon: "The full story is coming soon. Follow along on Instagram.",
+    posts: [
+      {
+        title: "First impressions of Lisbon",
+        pillar: "lifestyle",
+        excerpt: "The light sits lower than I expected, and the hills do the rest.",
+        date: "November 2026",
+        minutes: 4,
+        image: "assets/placeholders/stories/lisbon.jpg",
+        alt: "A yellow tram on a cobbled street in Lisbon, signed for Estrela",
+        body: [],
+      },
+      {
+        title: "Samsun, in the notebook",
+        pillar: "travel",
+        excerpt: "A Black Sea city that does not perform for visitors. Notes, not a highlight reel.",
+        date: "Earlier",
+        minutes: 6,
+        image: "assets/placeholders/stories/samsun.jpg",
+        alt: "Samsun at sunset, the city on the far shore under an orange sky",
+        status: "placeholder",
+        body: [],
+      },
+      {
+        title: "A castle in Lisbon",
+        pillar: "travel",
+        excerpt: "Stone above the roofs, once I have walked it enough times to tell the truth.",
+        date: "Soon",
+        minutes: 5,
+        image: "assets/placeholders/gallery/porto-after-dark.jpg",
+        alt: "The Dom Luís I Bridge lit at dusk over the river in Porto, standing in for a Lisbon castle note",
+        status: "upcoming",
+        body: [],
+      },
+      {
+        title: "The gardens",
+        pillar: "lifestyle",
+        excerpt: "The gardens I keep going back to, season by season.",
+        date: "Soon",
+        minutes: 4,
+        image: "assets/placeholders/gallery/the-planted-walk.jpg",
+        alt: "A garden path between flowering hedges",
+        status: "upcoming",
+        body: [],
+      },
+      {
+        title: "First day at work",
+        pillar: "growth",
+        excerpt: "How a working life actually fits into a new city.",
+        date: "Soon",
+        minutes: 5,
+        image: "assets/placeholders/gallery/the-page-unfinished.jpg",
+        alt: "A fountain pen writing on lined paper",
+        status: "upcoming",
+        body: [],
+      },
+      {
+        title: "The quiet work of care",
+        pillar: "nature",
+        excerpt: "Animal care, up close: patience, routine, and the hour that stays quiet.",
+        date: "Earlier",
+        minutes: 3,
+        image: "assets/placeholders/gallery/the-quiet-work-of-care.jpg",
+        alt: "Two guinea pigs eating carrot on a wooden floor",
+        status: "placeholder",
+        body: [],
+      },
+      {
+        title: "Gold in the grass",
+        pillar: "nature",
+        excerpt: "A watch in warm grass, before anything decides to move.",
+        date: "Earlier",
+        minutes: 3,
+        image: "assets/placeholders/gallery/gold-in-the-grass.jpg",
+        alt: "A lion standing in green grass",
+        status: "placeholder",
+        body: [],
+      },
+      {
+        title: "Sun on the valley",
+        pillar: "travel",
+        excerpt: "Light breaking through cloud over a green valley.",
+        date: "Earlier",
+        minutes: 3,
+        image: "assets/placeholders/gallery/sun-on-the-valley.jpg",
+        alt: "Sunlight breaking through cloud over a green mountain valley",
+        status: "placeholder",
+        body: [],
+      },
+      {
+        title: "The path up",
+        pillar: "travel",
+        excerpt: "Some days the only plan is the path.",
+        date: "Earlier",
+        minutes: 4,
+        image: "assets/placeholders/gallery/the-path-up.jpg",
+        alt: "A person hiking along a high mountain path",
+        status: "placeholder",
+        body: [],
+      },
+      {
+        title: "A night with the trees",
+        pillar: "lifestyle",
+        excerpt: "A lit tent, and the quiet after the day stops performing.",
+        date: "Earlier",
+        minutes: 3,
+        image: "assets/placeholders/gallery/a-night-with-the-trees.jpg",
+        alt: "A lit tent among trees at night",
+        status: "placeholder",
+        body: [],
+      },
+      {
+        title: "The long shelf",
+        pillar: "growth",
+        excerpt: "What I am learning, one book and one skill at a time.",
+        date: "Earlier",
+        minutes: 4,
+        image: "assets/placeholders/gallery/the-long-shelf.jpg",
+        alt: "Bookshelves in a library, with a row of hanging bulbs",
+        status: "placeholder",
+        body: [],
+      },
+      {
+        title: "A red pause",
+        pillar: "nature",
+        excerpt: "The moment just before an animal decides you are not a threat.",
+        date: "Earlier",
+        minutes: 3,
+        image: "assets/placeholders/gallery/a-red-pause.jpg",
+        alt: "A red fox looking toward the camera",
+        status: "placeholder",
+        body: [],
+      },
+    ],
+  },
+
+  social: {
+    heading: "Follow & collaborate",
+    intro: "Follow the journey or send a DM for collaborations.",
+    follow: "Follow the journey",
+    collab: "DM for collabs",
+  },
+
+  footer: {},
+
+  // Instagram is the only profile. Follow and collaborations both use this link.
+  socials: [
+    {
+      network: "instagram",
+      label: "@beyondthewild.journey",
+      url: "https://www.instagram.com/beyondthewild.journey",
+      verb: "Follow the journey",
+    },
+  ],
 };
